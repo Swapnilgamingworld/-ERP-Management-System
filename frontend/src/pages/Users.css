@@ -1,0 +1,222 @@
+.users-container {
+  padding: 40px 30px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.users-header {
+  margin-bottom: 35px;
+  animation: slideInDown 0.5s ease;
+}
+
+.users-header h1 {
+  margin: 0;
+  color: #1e3c72;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.users-header p {
+  color: #7f8c8d;
+  margin: 10px 0 0 0;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.users-table-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  animation: slideInUp 0.5s ease;
+}
+
+.users-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table-container thead {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+}
+
+.users-table-container th {
+  padding: 18px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.users-table-container td {
+  padding: 18px;
+  border-bottom: 1px solid #ecf0f1;
+  color: #34495e;
+}
+
+.users-table-container tbody tr {
+  transition: all 0.3s ease;
+}
+
+.users-table-container tbody tr:hover {
+  background: #f8f9fa;
+  box-shadow: inset 0 0 10px rgba(52, 152, 219, 0.05);
+}
+
+.users-table-container input,
+.role-select {
+  padding: 10px;
+  border: 2px solid #ecf0f1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.users-table-container input::placeholder {
+  color: #bdc3c7;
+}
+
+.users-table-container input:focus {
+  outline: none;
+  border-color: #3498db;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.role-select {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.role-select.role-admin {
+  background: #fff3cd;
+  border-color: #f39c12;
+}
+
+.role-select.role-manager {
+  background: #e7f3ff;
+  border-color: #3498db;
+}
+
+.edit-btn,
+.delete-btn,
+.save-btn,
+.cancel-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-right: 8px;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.2);
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(231, 76, 60, 0.2);
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+.save-btn {
+  background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(39, 174, 96, 0.2);
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+.cancel-btn {
+  background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(149, 165, 166, 0.2);
+}
+
+.cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(149, 165, 166, 0.3);
+}
+
+.loading {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 60px 30px;
+  font-size: 1.1rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .users-container {
+    padding: 20px 15px;
+  }
+
+  .users-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .users-table-container table {
+    font-size: 0.85rem;
+  }
+
+  .users-table-container th,
+  .users-table-container td {
+    padding: 12px 8px;
+  }
+
+  .edit-btn,
+  .delete-btn,
+  .save-btn,
+  .cancel-btn {
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+}
